@@ -68,7 +68,7 @@ export const projects = [
     ],
     showLiveInResume: true,
     github: "https://github.com/harshvardhansoni12-code",
-    demo: "https://chat-mini-production-de18.up.railway.app",
+    demo: "https://chat-mini-beryl.vercel.app/",
   },
 ];
 
@@ -94,5 +94,5 @@ export const skills = [
 export const education = {
   institution: "baderia global college of engineering and management",
   degree: "btech in aiml",
-  graduation: "",
+  graduation: "6/2028",
 };
