@@ -36,6 +36,9 @@ export default function ResumeModal({ isOpen, onClose }) {
           <h3 className="text-xl sm:text-2xl font-bold text-[#2A211B] font-sans tracking-tight">
             {personalInfo.fullName}
           </h3>
+          <p className="font-mono text-xs text-[#736658] mt-1">
+            {personalInfo.degree} | Expected Graduation: {personalInfo.expectedGraduation}
+          </p>
           <p className="font-mono text-xs sm:text-sm text-[#736658] mt-1 flex flex-wrap gap-x-3 gap-y-1">
             <span>{personalInfo.phone}</span>
             <span>·</span>
@@ -70,6 +73,16 @@ export default function ResumeModal({ isOpen, onClose }) {
 
         {/* Resume Content Body */}
         <div className="space-y-6 text-sm text-[#453B31]">
+          {/* Professional Summary */}
+          <div className="space-y-2">
+            <h4 className="font-mono font-bold text-xs tracking-wider text-[#736556] border-b border-[#ECE4D8] pb-1">
+              professional summary
+            </h4>
+            <p className="text-xs sm:text-sm text-[#50443A] leading-relaxed">
+              {personalInfo.summary}
+            </p>
+          </div>
+
           {/* Projects Section */}
           <div className="space-y-4">
             <h4 className="font-mono font-bold text-xs tracking-wider text-[#736556] border-b border-[#ECE4D8] pb-1">

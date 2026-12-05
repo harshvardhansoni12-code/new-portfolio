@@ -45,7 +45,7 @@ export default function Hero({ onSelectProject }) {
             href="#education"
             className="link-underlined font-medium text-[#2E251E]"
           >
-            baderia global college of engineering and management
+            baderia global institute of engineering and management
           </a>
           , building responsive web applications and ai tools.
         </p>
